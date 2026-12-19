@@ -1,30 +1,21 @@
-# Siddik Gadkari
+# 💫 About Me:
+# Hi, I'm Siddik Gadkari 👋<br><br>I'm a third-year B.Tech student specializing in **Artificial Intelligence & Machine Learning**, passionate about exploring AI technologies and building innovative solutions.<br><br>I'm also the **Founder of [ValQ Studio](https://valqstudio.com)**, where we turn ideas into practical digital products and software solutions.<br><br>🌱 Currently learning AI, Machine Learning & Generative AI.  <br>🚀 Passionate about innovation, technology, and problem-solving.
 
-### AI & Machine Learning Student | Software Builder | Founder at ValQ Studio
 
-I am a third-year B.Tech student specializing in **Artificial Intelligence and Machine Learning**, with a strong interest in building practical technology solutions. I enjoy exploring Python, machine learning, and emerging AI technologies while continuously strengthening my problem-solving and development skills.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/siddhik-gadakari-455995439/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gadakarisiddhik@gmail.com) 
 
-### About Me
-- 🎓 Pursuing B.Tech in Artificial Intelligence & Machine Learning.
-- 🤖 Exploring Machine Learning, Generative AI, and Retrieval-Augmented Generation (RAG).
-- 🐍 Working with Python and core data/ML libraries.
-- 💡 Interested in turning ideas into useful, real-world technology products.
-- 🚀 Focused on continuous learning, experimentation, and building projects.
-
-### ValQ Studio
-I am also the **Founder of [ValQ Studio](https://valqstudio.com)**, a digital solutions studio focused on turning ideas into practical digital experiences. We work on websites, custom software, business management systems, and digital products that help businesses improve their operations and grow.
-
-**Our tagline:** *Innovating Ideas Into Digital Reality.*
-
-🌐 Website: [valqstudio.com](https://valqstudio.com)
-
-### 💻 Tech Stack
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-### 📊 GitHub Stats
-![](https://github-readme-stats.shion.dev/api?username=gadakarisiddhik&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=gadakarisiddhik&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=gadakarisiddhik&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=gadakarisiddhik&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=gadakarisiddhik&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=gadakarisiddhik&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 [![](https://komarev.com/ghpvc/?username=gadakarisiddhik&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
